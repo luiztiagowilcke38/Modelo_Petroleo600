@@ -1,0 +1,22 @@
+Neste capítulo, abordamos a modelagem da oferta, demanda e a volatilidade intrínseca do mercado de petróleo.
+
+\section{Ofertca e Demanda Global}
+A oferta global de petróleo $Q_s$ é modelada como uma função do preço $P$ e do custo marginal de extração $C_m$:
+\begin{equation}
+Q_s(P) = \gamma (P - C_m)^\delta + Q_{disponivel}
+\end{equation}
+Onde $\gamma$ e $\delta$ são parâmetros de calibração que capturam a sensibilidade da produção às variações de preço.
+
+A demanda agregada $Q_d$ é expressa pela relação:
+\begin{equation}
+Q_d = \alpha P^{-\epsilon_p} Y^{\epsilon_y} + S
+\end{equation}
+Onde $\epsilon_p$ representa a elasticidade-preço e $\epsilon_y$ a elasticidade-renda em relação ao PIB global $Y$.
+
+\section{Modelo de Volatilidade Estocástica de Heston}
+Para capturar o sorriso de volatilidade e a curtose excessiva observada em períodos de guerra, utilizamos o modelo de Heston:
+\begin{align}
+dS_t &= \mu S_t dt + \sqrt{v_t} S_t dW_{1,t} \\
+dv_t &= \kappa (\theta - v_t) dt + \sigma \sqrt{v_t} dW_{2,t}
+\end{align}
+Com correlação $dW_{1,t} dW_{2,t} = \rho dt$. Este sistema de equações diferenciais estocásticas permite modelar a reversão à média da volatilidade ($\kappa$) e a volatilidade da volatilidade ($\sigma$).

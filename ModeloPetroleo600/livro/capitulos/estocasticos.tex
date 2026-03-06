@@ -1,0 +1,23 @@
+O impacto da guerra no Irã é modelado através de processos de contagem e saltos discretos nos preços.
+
+\section{Processo de Pulo de Merton}
+Choques geopolíticos súbitos, como ataques a refinarias ou bloqueios navais, são modelados via Difusão de Pulo (Merton, 1976):
+\begin{equation}
+\frac{dS_t}{S_t} = \mu dt + \sigma dW_t + d \left( \sum_{i=1}^{N_t} (Y_i - 1) \right)
+\end{equation}
+Onde $N_t$ é um processo de Poisson com intensidade $\lambda$ e $Y_i$ é o tamanho do pulo, seguindo uma distribuição Log-Normal: $\ln(Y_i) \sim N(\mu_p, \delta_p^2)$.
+
+\section{Filtro de Kalman para Variáveis Latentes}
+Para extrair o "preço justo" em meio ao ruído de mercado, aplicamos o Filtro de Kalman em um modelo de estado-espaço:
+\begin{align}
+x_t &= A x_{t-1} + w_t, \quad w_t \sim N(0, Q) \\
+z_t &= H x_t + v_t, \quad v_t \sim N(0, R)
+\end{align}
+O ganho de Kalman $K_t = P_t^- H^T (H P_t^- H^T + R)^{-1}$ minimiza a variância do erro de estimativa.
+
+\section{Cópulas e Dependência de Cauda}
+A dependência entre a intensidade do conflito e o preço do barril em cenários extremos é modelada pela Cópula de Gumbel:
+\begin{equation}
+C(u, v) = \exp \left( -[ (-\ln u)^\theta + (-\ln v)^\theta ]^{1/\theta} \right)
+\end{equation}
+Esta abordagem é superior à correlação linear por capturar a dependência assimétrica nas caudas superiores.

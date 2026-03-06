@@ -1,0 +1,87 @@
+\documentclass[12pt,a4paper,oneside]{book}
+\usepackage[utf8]{inputenc}
+\usepackage[portuguese]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{cite}
+\usepackage{titlesec}
+\usepackage{color}
+
+\usepackage{tikz}
+\usetikzlibrary{shapes,arrows,positioning,calc}
+
+\geometry{left=3cm, right=2cm, top=3cm, bottom=2cm}
+
+\begin{document}
+
+% --- CAPA PERSONALIZADA ---
+\begin{titlepage}
+    \begin{tikzpicture}[remember picture,overlay]
+        % Fundo Colorido
+        \fill[blue!90!black] (current page.south west) rectangle (current page.north east);
+        
+        % Elementos Geométricos Decorativos (Simbolizando Redes e Fluxos)
+        \foreach \i in {1,...,20} {
+            \draw[white, opacity=0.1, line width=0.5pt] 
+                ($(current page.south west) + (rnd*21, rnd*29)$) -- 
+                ($(current page.south west) + (rnd*21, rnd*29)$);
+        }
+        
+        \node[anchor=north east, opacity=0.2] at (current page.north east) {
+            \includegraphics[width=0.8\paperwidth]{../analise_estatistica_petroleo.png}
+        };
+
+        % Título Principal
+        \node[text=white, font=\huge\bfseries\sffamily, align=center, text width=15cm] 
+            at ($(current page.center) + (0,5)$) {
+            MODELO ESTATÍSTICO AVANÇADO\\ DO PREÇO DO PETRÓLEO
+        };
+        
+        % Subtítulo
+        \node[text=yellow!80, font=\Large\sffamily, align=center, text width=12cm] 
+            at ($(current page.center) + (0,2)$) {
+            Análise e Previsão no Contexto\\ da Crise do Irã 2026
+        };
+
+        % Linha Decorativa
+        \draw[white, line width=2pt] ($(current page.center) + (-5,0)$) -- ($(current page.center) + (5,0)$);
+
+        % Autor
+        \node[text=white, font=\LARGE\sffamily] 
+            at ($(current page.center) + (0,-4)$) {
+            Luiz Tiago Wilcke
+        };
+
+        % Rodapé
+        \node[text=white!70, font=\small\sffamily] 
+            at ($(current page.south) + (0,2)$) {
+            2026
+        };
+    \end{tikzpicture}
+\end{titlepage}
+
+\renewcommand{\contentsname}{Sumário}
+\tableofcontents
+
+\chapter{Introdução e Contexto Geopolítico}
+\input{capitulos/introducao.tex}
+
+\chapter{Fundamentos e Dinâmica de Volatilidade}
+\input{capitulos/fundamentos.tex}
+
+\chapter{Processos Estocásticos e Choques de Guerra}
+\input{capitulos/estocasticos.tex}
+
+\chapter{Macroeconomia, Derivativos e Hedging}
+\input{capitulos/macro_derivativos.tex}
+
+\chapter{Matemática Avançada e Sistemas Caóticos}
+\input{capitulos/avancada_caos.tex}
+
+\chapter{Conclusão e Integração de Resultados}
+\input{capitulos/conclusao.tex}
+
+\end{document}

@@ -1,0 +1,22 @@
+A conexão entre o mercado de energia e as variáveis macroeconômicas é fundamental para entender o repasse de custos.
+
+\section{Vetores Autorregressivos (VAR)}
+Modelamos a interação dinâmica entre o preço do petróleo ($P$), a taxa de câmbio USD/BRL ($E$) e o índice DXY ($D$):
+\begin{equation}
+Y_t = \nu + \sum_{i=1}^p \Phi_i Y_{t-i} + \varepsilon_t
+\end{equation}
+Onde $Y_t = [P_t, E_t, D_t]^T$ e $\varepsilon_t$ é um vetor de ruído branco.
+
+\section{Precificação de Opções e PDE de Black-Scholes}
+Estratégias de \textit{hedging} são avaliadas através da equação diferencial parcial de Black-Scholes:
+\begin{equation}
+\frac{\partial C}{\partial t} + r S \frac{\partial C}{\partial S} + \frac{1}{2} \sigma^2 S^2 \frac{\partial^2 C}{\partial S^2} - rC = 0
+\end{equation}
+A solução analítica para uma opção de compra (\textit{call}) é dada por $C = S N(d_1) - K e^{-rt} N(d_2)$, permitindo o cálculo das Gregas ($\Delta, \Gamma, \mathcal{V}$) para o gerenciamento de risco.
+
+\section{Teoria dos Jogos e Equilíbrio de Nash}
+A competição entre a OPEC+ e a produção iraniana sob sanções é modelada como um jogo de Cournot estocástico. O equilíbrio de Nash é atingido quando:
+\begin{equation}
+\frac{P - MC_i}{P} = \frac{s_i}{\epsilon}
+\end{equation}
+Onde $MC_i$ é o custo marginal do produtor $i$ e $s_i$ sua quota de mercado.

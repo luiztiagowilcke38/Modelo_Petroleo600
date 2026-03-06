@@ -1,0 +1,25 @@
+Para fenômenos de alta frequência e regimes não-lineares, utilizamos técnicas de vanguarda matemática.
+
+\section{Decomposição Wavelet}
+As séries temporais são decompostas em diferentes escalas de tempo usando a Transformada Wavelet Discreta (DWT). A aproximação $a_j$ e o detalhe $d_j$ são calculados por:
+\begin{align}
+a_j[k] &= \sum_n x[n] g[n - 2^j k] \\
+d_j[k] &= \sum_n x[n] h[n - 2^j k]
+\end{align}
+Isto permite separar a tendência de longo prazo dos ruídos de curto prazo causados por notícias de guerra.
+
+\section{Atratores Caóticos e Sistema de Lorenz}
+A dinâmica de preços em mercados sob estresse pode exibir comportamento caótico, modelado por uma adaptação das equações de Lorenz:
+\begin{align}
+\dot{x} &= \sigma(y - x) \\
+\dot{y} &= x(\rho - z) - y \\
+\dot{z} &= xy - \beta z
+\end{align}
+Onde a sensibilidade às condições iniciais é medida pelo maior expoente de Lyapunov $\lambda > 0$, indicando a imprevisibilidade inerente do sistema em horizontes longos.
+
+\section{Teoria do Valor Extremo (GEV)}
+A probabilidade de eventos de "Cisne Negro" é estimada via Distribuição de Valores Extremos Generalizada:
+\begin{equation}
+G(x; \mu, \sigma, \xi) = \exp \left( - \left[ 1 + \xi \left( \frac{x - \mu}{\sigma} \right) \right]^{-1/\xi} \right)
+\end{equation}
+Esta modelagem é essencial para o cálculo do Valor em Risco (VaR) em cenários de colapso de infraestrutura.

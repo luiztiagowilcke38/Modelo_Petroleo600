@@ -1,0 +1,18 @@
+\babel@toc {portuguese}{}\relax 
+\contentsline {chapter}{\numberline {1}Introdução e Contexto Geopolítico}{2}{chapter.1}%
+\contentsline {chapter}{\numberline {2}Fundamentos e Dinâmica de Volatilidade}{3}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Ofertca e Demanda Global}{3}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Modelo de Volatilidade Estocástica de Heston}{3}{section.2.2}%
+\contentsline {chapter}{\numberline {3}Processos Estocásticos e Choques de Guerra}{4}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Processo de Pulo de Merton}{4}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Filtro de Kalman para Variáveis Latentes}{4}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Cópulas e Dependência de Cauda}{4}{section.3.3}%
+\contentsline {chapter}{\numberline {4}Macroeconomia, Derivativos e Hedging}{5}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Vetores Autorregressivos (VAR)}{5}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Precificação de Opções e PDE de Black-Scholes}{5}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Teoria dos Jogos e Equilíbrio de Nash}{5}{section.4.3}%
+\contentsline {chapter}{\numberline {5}Matemática Avançada e Sistemas Caóticos}{6}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Decomposição Wavelet}{6}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Atratores Caóticos e Sistema de Lorenz}{6}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Teoria do Valor Extremo (GEV)}{7}{section.5.3}%
+\contentsline {chapter}{\numberline {6}Conclusão e Integração de Resultados}{8}{chapter.6}%
